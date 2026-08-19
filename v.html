@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class Inheritance</title>
+</head>
+
+<body>
+
+    <h2>JavaScript Class Inheritance</h2>
+    <p id="output"></p>
+
+    <script>
+
+        // Parent Class
+        class Animal {
+
+            constructor(name) {
+                this.name = name;
+            }
+
+            eat() {
+                return this.name + " is eating.";
+            }
+        }
+
+        // Child Class
+        class Dog extends Animal {
+
+            bark() {
+                return this.name + " is barking.";
+            }
+        }
+
+        // Create object of Child Class
+        let dog1 = new Dog("Tommy");
+
+        // Using inherited method
+        let result = dog1.eat();
+
+        // Using child class method
+        result += "<br>" + dog1.bark();
+
+        document.getElementById("output").innerHTML = result;
+
+    </script>
+
+</body>
+</html>
